@@ -1,0 +1,15 @@
+split101_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split101_fit42_export.txt
+split101_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split101_fit42_analysis.txt
+split202_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split202_fit42_export.txt
+split202_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split202_fit42_analysis.txt
+split303_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split303_fit42_export.txt
+split303_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split303_fit42_analysis.txt
+split404_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split404_fit42_export.txt
+split404_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split404_fit42_analysis.txt
+split505_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split505_fit42_export.txt
+split505_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split505_fit42_analysis.txt
+Phase completed. Preserve every run and log.
+
+real	54m43,805s
+user	636m10,306s
+sys	9m54,970s

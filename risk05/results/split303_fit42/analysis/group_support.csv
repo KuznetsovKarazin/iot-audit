@@ -1,0 +1,21 @@
+part,label,rows,groups,total_groups,zero_support_draws_test,zero_support_fraction_test
+validation,C&C,573,462,11901,,
+validation,Exfiltration,4427,678,11901,,
+validation,Exploitation,227,162,11901,,
+validation,Lateral _movement,6319,1718,11901,,
+validation,Normal,84284,11336,11901,,
+validation,RDOS,28200,17,11901,,
+validation,Reconnaissance,25518,396,11901,,
+validation,Tampering,1025,995,11901,,
+validation,Weaponization,13452,493,11901,,
+validation,crypto-ransomware,92,92,11901,,
+test,C&C,573,455,11905,0,0.0
+test,Exfiltration,4427,655,11905,0,0.0
+test,Exploitation,227,192,11905,0,0.0
+test,Lateral _movement,6319,1715,11905,0,0.0
+test,Normal,84283,11351,11905,0,0.0
+test,RDOS,28218,14,11905,0,0.0
+test,Reconnaissance,25518,392,11905,0,0.0
+test,Tampering,1024,986,11905,0,0.0
+test,Weaponization,13452,518,11905,0,0.0
+test,crypto-ransomware,92,92,11905,0,0.0
