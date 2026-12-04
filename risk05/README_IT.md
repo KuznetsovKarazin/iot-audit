@@ -60,3 +60,5 @@ Nella campagna RISK-05 `--q-reference` fissa la miscela della Validation storica
 Sono ancora intervalli condizionati alle predizioni e alle scelte Validation: il bootstrap non rifà il training né seleziona di nuovo la soglia. Le nuove partizioni valutano separatamente la sensibilità al partizionamento. I gruppi sono proxy, non catture indipendenti; la quota di draw senza classi e i gruppi per classe devono accompagnare i risultati.
 
 Nessun esperimento X-IIoTID nuovo è stato eseguito nella preparazione di questo pacchetto. Le verifiche automatiche usano matrici storiche e fixture sintetiche. Gli output sintetici non sono risultati dell'articolo.
+
+Convenzione JSON: in `analysis/scope.json` e `run/metadata.json` il parametro XGBoost `missing` è salvato come `NaN`, estensione non standard che i lettori JSON stretti possono rifiutare. Gli script scrivono e leggono questi file con il modulo `json` della libreria standard di Python (`json.dumps`/`json.loads` con le impostazioni predefinite), che accetta `NaN`.
