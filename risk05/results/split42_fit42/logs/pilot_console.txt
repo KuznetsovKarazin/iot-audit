@@ -1,0 +1,7 @@
+split42_fit42 export log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split42_fit42_export.txt
+split42_fit42 analysis log: /home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/logs/split42_fit42_analysis.txt
+Phase completed. Preserve every run and log.
+
+real	21m24,438s
+user	201m21,028s
+sys	13m38,678s

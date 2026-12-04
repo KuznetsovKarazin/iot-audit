@@ -1,0 +1,15 @@
+{
+  "observed_split_seeds": [
+    42,
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "missing_planned_seeds": [],
+  "unexpected_seeds": [],
+  "all_planned_runs_present": true,
+  "independent_captures": false,
+  "frequency_scope": "descriptive overlapping partitions"
+}

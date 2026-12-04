@@ -1,0 +1,7 @@
+run,role,split_seed,fit_seed,partition_signature,source,test_invalid_fraction,q_policy
+split101_fit42,new_splits,101,42,3305405ebd85f063eb53023a9d498b6ae587214571b99255d38b410486c5131f,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split101_fit42/scope.json,0.0,fixed historical Validation mixture across runs
+split202_fit42,new_splits,202,42,21fbf25812c03690620ce9df39903a80f6819e95822151acb628d370ed8d5eef,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split202_fit42/scope.json,0.0,fixed historical Validation mixture across runs
+split303_fit42,new_splits,303,42,1e96fb495cf32ed8dcae9975095a83ef1f5cabc2dcc5a616d06a8ce6a3c7a0fa,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split303_fit42/scope.json,0.0,fixed historical Validation mixture across runs
+split404_fit42,new_splits,404,42,84192ad0d3f7360c93939c77dcf82c1f7766b736c17961373cebeffe11b2f9ba,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split404_fit42/scope.json,0.0,fixed historical Validation mixture across runs
+split42_fit42,anchor42,42,42,64b058375760bc2eef56b31258d26cc7deca45cf4de248329da918b88b69059b,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split42_fit42/scope.json,0.0,fixed historical Validation mixture across runs
+split505_fit42,new_splits,505,42,ac090eca65378b5a5fd04a5f0b342133496d466cdc90016c71565fc4c9e2aaad,/home/andrew/Documents/PW_Pluma_cybersec/campaign_risk05/analyses/split505_fit42/scope.json,0.0,fixed historical Validation mixture across runs

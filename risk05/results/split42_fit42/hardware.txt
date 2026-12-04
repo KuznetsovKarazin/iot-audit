@@ -1,0 +1,5 @@
+CPU(s):                                  20
+Model name:                              12th Gen Intel(R) Core(TM) i7-12700H
+CPU(s) scaling MHz:                      16%
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       9,9Gi       475Mi       1,1Gi       6,2Gi       5,4Gi

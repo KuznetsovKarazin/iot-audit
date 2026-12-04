@@ -1,0 +1,437 @@
+{
+  "plans": [
+    {
+      "pool": "three",
+      "scenario": 0,
+      "pi": 0.001,
+      "lam": 1,
+      "r": 0.001001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:0",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 0,
+      "pi": 0.001,
+      "lam": 1,
+      "r": 0.001001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:0",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 1,
+      "pi": 0.001,
+      "lam": 10,
+      "r": 0.01001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:1",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 1,
+      "pi": 0.001,
+      "lam": 10,
+      "r": 0.01001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:1",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 2,
+      "pi": 0.001,
+      "lam": 100,
+      "r": 0.1001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:2",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 2,
+      "pi": 0.001,
+      "lam": 100,
+      "r": 0.1001001001001001,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:2",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 3,
+      "pi": 0.01,
+      "lam": 1,
+      "r": 0.010101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:3",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 3,
+      "pi": 0.01,
+      "lam": 1,
+      "r": 0.010101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:3",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 4,
+      "pi": 0.01,
+      "lam": 10,
+      "r": 0.10101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:4",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 4,
+      "pi": 0.01,
+      "lam": 10,
+      "r": 0.10101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:4",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 5,
+      "pi": 0.01,
+      "lam": 100,
+      "r": 1.0101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:lgbm",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:5",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 5,
+      "pi": 0.01,
+      "lam": 100,
+      "r": 1.0101010101010102,
+      "eta": 0.0,
+      "fixed_cost": "fixed:lgbm",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:5",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 6,
+      "pi": 0.1,
+      "lam": 1,
+      "r": 0.11111111111111112,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:6",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 6,
+      "pi": 0.1,
+      "lam": 1,
+      "r": 0.11111111111111112,
+      "eta": 0.0,
+      "fixed_cost": "fixed:xgb",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:xgb:6",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 7,
+      "pi": 0.1,
+      "lam": 10,
+      "r": 1.1111111111111112,
+      "eta": 0.0,
+      "fixed_cost": "fixed:lgbm",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:7",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 7,
+      "pi": 0.1,
+      "lam": 10,
+      "r": 1.1111111111111112,
+      "eta": 0.0,
+      "fixed_cost": "fixed:lgbm",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:7",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    },
+    {
+      "pool": "three",
+      "scenario": 8,
+      "pi": 0.1,
+      "lam": 100,
+      "r": 11.11111111111111,
+      "eta": 0.0,
+      "fixed_cost": "fixed:lgbm",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:8",
+      "models": [
+        "xgb",
+        "lgbm",
+        "rf"
+      ]
+    },
+    {
+      "pool": "six",
+      "scenario": 8,
+      "pi": 0.1,
+      "lam": 100,
+      "r": 11.11111111111111,
+      "eta": 0.0,
+      "fixed_cost": "fixed:rf_no_host",
+      "macro_f1": "fixed:xgb",
+      "best_rule": "threshold:lgbm:8",
+      "models": [
+        "xgb",
+        "rf_no_host",
+        "lgbm",
+        "rf",
+        "logreg",
+        "logreg_no_host"
+      ]
+    }
+  ],
+  "used_rules": {
+    "fixed:lgbm": {
+      "model": "lgbm",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.006414432473064394,
+      "B": 0.001352569882777277
+    },
+    "fixed:logreg": {
+      "model": "logreg",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.027536744925213,
+      "B": 0.061969056997769445
+    },
+    "fixed:logreg_no_host": {
+      "model": "logreg_no_host",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.029465599510109717,
+      "B": 0.030053153623463526
+    },
+    "fixed:rf": {
+      "model": "rf",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.008231013131080286,
+      "B": 0.0012576526980209767
+    },
+    "fixed:rf_no_host": {
+      "model": "rf_no_host",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.005574997204457494,
+      "B": 0.005884865454890608
+    },
+    "fixed:xgb": {
+      "model": "xgb",
+      "rule": "fixed",
+      "threshold": null,
+      "A": 0.006940609723413031,
+      "B": 0.0011983294575482891
+    },
+    "threshold:lgbm:5": {
+      "model": "lgbm",
+      "rule": "threshold",
+      "threshold": 0.2056715445113203,
+      "A": 0.004647957907105704,
+      "B": 0.0022186891936785153
+    },
+    "threshold:lgbm:7": {
+      "model": "lgbm",
+      "rule": "threshold",
+      "threshold": 0.09726179695595283,
+      "A": 0.003758456529008858,
+      "B": 0.003191590337430592
+    },
+    "threshold:lgbm:8": {
+      "model": "lgbm",
+      "rule": "threshold",
+      "threshold": 0.002071746051523382,
+      "A": 0.0012904034095007066,
+      "B": 0.013490104883489156
+    },
+    "threshold:xgb:0": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.9741935729980469,
+      "A": 0.036193856397440216,
+      "B": 3.559394428361255e-05
+    },
+    "threshold:xgb:1": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.9483020901679993,
+      "A": 0.02288897359891795,
+      "B": 7.11878885672251e-05
+    },
+    "threshold:xgb:2": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.7005613446235657,
+      "A": 0.0091956836419681,
+      "B": 0.0006762849413886385
+    },
+    "threshold:xgb:3": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.9483020901679993,
+      "A": 0.02288897359891795,
+      "B": 7.11878885672251e-05
+    },
+    "threshold:xgb:4": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.7005613446235657,
+      "A": 0.0091956836419681,
+      "B": 0.0006762849413886385
+    },
+    "threshold:xgb:6": {
+      "model": "xgb",
+      "rule": "threshold",
+      "threshold": 0.7005613446235657,
+      "A": 0.0091956836419681,
+      "B": 0.0006762849413886385
+    }
+  },
+  "q_by_label": {
+    "C&C": 0.0071786519669255824,
+    "Exfiltration": 0.0554622901528439,
+    "Exploitation": 0.0028438987722375344,
+    "Lateral _movement": 0.07916562265096468,
+    "RDOS": 0.3531320471059885,
+    "Reconnaissance": 0.31969431220245553,
+    "Tampering": 0.012841393134552744,
+    "Weaponization": 0.1685291906790278,
+    "crypto-ransomware": 0.0011525933350037584
+  }
+}

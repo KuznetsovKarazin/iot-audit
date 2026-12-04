@@ -1,0 +1,61 @@
+{
+  "version": "RISK05-v1",
+  "date": "2026-11-22",
+  "status": "proposed to P. Fares on 2026-11-22",
+  "proposal_channel": "Trello task card; availability and first checkpoint to be confirmed",
+  "email_status": "not sent by the assistant; supervisor will send the unchanged accompanying message",
+  "dataset": "X-IIoTID class2",
+  "dataset_sha256": "7b9290057ee42e784da3c0d84b781815502c9205c74175c96374e71a5ffd98a0",
+  "base_repository": "https://github.com/KuznetsovKarazin/iot-audit",
+  "base_commit": "bf93a92583ca01c76fe7314558f046b2d4e34b6e",
+  "anchor_split_seed": 42,
+  "new_split_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "fit_seed": 42,
+  "grouping": "inferred-runs; unchanged original implementation",
+  "primary_pool": [
+    "rf",
+    "xgb",
+    "lgbm",
+    "logreg",
+    "rf_no_host",
+    "logreg_no_host"
+  ],
+  "historical_pool": [
+    "rf",
+    "xgb",
+    "lgbm"
+  ],
+  "primary_contrast": "Validation cost choice minus Validation Macro-F1 choice, evaluated on Test",
+  "q_source": "historical Validation confusion matrix",
+  "q_reference_sha256": "7f823fedd33fbeee204878a98204fd711e4f274e7ff9ac5e687d333735ccefbd",
+  "pi": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "lambda": [
+    1,
+    10,
+    100
+  ],
+  "eta": 0,
+  "bootstrap_reps": 2000,
+  "bootstrap_seed": 20261122,
+  "bootstrap_unit": "reconstructed group; shared model/rule draws",
+  "bootstrap_reselects": false,
+  "missing_class_draws": "retain invalid status; report fraction; conditional valid-draw quantiles",
+  "split_frequency": "descriptive; no independent-capture or binomial interpretation",
+  "script_hashes": {
+    "next_experiment/run_campaign.py": "30d141bbd63b247ceffc04f81dee54e0a9198190c63e036816ef4b6c362969cc",
+    "next_experiment/export_predictions.py": "be51c46315a923c0a0a6cc8e4a4757f440df99929acb03c28d268efc17ca6cf7",
+    "next_experiment/summarize_runs.py": "71d3154ee8a652bb6cd678fd4d5905934866a3fd6cc122a0b5575891b0603a67",
+    "next_experiment/paired_analysis.py": "cb6285df5b947a86a0985e49c8a2c2dd7a4751c4238b8b073992fb7e1bd402e4"
+  },
+  "task_card_url": "https://trello.com/c/POWWrXK3"
+}
